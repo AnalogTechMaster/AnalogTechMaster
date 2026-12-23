@@ -1,15 +1,28 @@
 # Mongwoiching Marma
+#### `ANALOG TECH MASTER` / MONGWOI LABS
 
-**Mongwoi Labs** · Technology & digital products
+**Technology. Learning. Security.**
 
-[Visit Mongwoi Labs](https://mongwoilabs.me)
+Exploring ideas and building digital experiences with curiosity and purpose.
+
+[Explore Mongwoi Labs](https://mongwoilabs.me)
 
 ---
 
-### Exploring technology and ideas
+### 01 / THE DIRECTION
 
-Curious about software, AI, and building useful digital experiences.
+A multidisciplinary perspective on software, design, learning and cybersecurity.
 
-### Areas of interest
+### 02 / TECHNOLOGY IN VIEW
 
-`Software & web` · `AI & emerging technology` · `Learning by building`
+Languages and technologies I am exploring:
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
+
+### 03 / BEYOND THE CODE
+
+`Operating systems`  ·  `Security toolkits`  ·  `Cybersecurity`  ·  `Privacy`
+
+---
+
+**Learn widely. Build thoughtfully. Keep exploring.**
