@@ -1,16 +1,15 @@
-## Hi there 👋
+# Mongwoiching Marma
 
-<!--
-**AnalogTechMaster/AnalogTechMaster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mongwoi Labs** · Technology & digital products
 
-Here are some ideas to get you started:
+[Visit Mongwoi Labs](https://mongwoilabs.me)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Exploring technology and ideas
+
+Curious about software, AI, and building useful digital experiences.
+
+### Areas of interest
+
+`Software & web` · `AI & emerging technology` · `Learning by building`
